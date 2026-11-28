@@ -29,3 +29,14 @@ Custom STM32F103-based development board designed in KiCad for embedded systems 
 | Input voltage     | 5 V           |
 | Operating voltage | 3.3 V         |
 | Design software   | KiCad         |
+## PCB Layout
+
+<p align="center">
+  <img src="images/pcb-layout.png" width="80%">
+</p>
+
+## Schematic
+
+<p align="center">
+  <img src="images/schematic.png" width="100%">
+</p>
