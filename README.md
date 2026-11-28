@@ -14,33 +14,25 @@ Custom STM32F103-based development board designed in KiCad for embedded systems 
 
 
 
-- STM32F103C8T6 microcontroller
+* STM32F103C8T6 microcontroller
+* ARM Cortex-M3 architecture
+* 5 V USB Micro-B power supply
+* AMS1117-3.3 voltage regulator
+* 16 MHz crystal oscillator
+* SWD programming and debugging interface
+* UART and I2C communication interfaces
+* BOOT0 configuration switch
+* Power indicator LED
 
-- ARM Cortex-M3 architecture
+## 
 
-- 5 V USB Micro-B power supply
-
-- AMS1117-3.3 voltage regulator
-
-- 16 MHz crystal oscillator
-
-- SWD programming and debugging interface
-
-- UART and I2C communication interfaces
-
-- BOOT0 configuration switch
-
-- Power indicator LED
-
-
-
-## PCB Specifications
+\## PCB Specifications
 
 
 
 | Parameter         | Specification |
 
-| ----------------- | ------------- |
+|-------------------|---------------|
 
 | PCB layers        | 2             |
 
@@ -51,6 +43,4 @@ Custom STM32F103-based development board designed in KiCad for embedded systems 
 | Operating voltage | 3.3 V         |
 
 | Design software   | KiCad         |
-
-
 
