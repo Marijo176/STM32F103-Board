@@ -26,7 +26,7 @@ Custom STM32F103-based development board designed in KiCad for embedded systems 
 
 ## 
 
-\## PCB Specifications
+## PCB Specifications
 
 
 
