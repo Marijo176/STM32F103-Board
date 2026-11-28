@@ -1,8 +1,8 @@
-\# STM32F103 Development Board
+# STM32F103 Development Board
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -10,31 +10,31 @@ Custom STM32F103-based development board designed in KiCad for embedded systems 
 
 
 
-\## Hardware Features
+## Hardware Features
 
 
 
-\- STM32F103C8T6 microcontroller
+- STM32F103C8T6 microcontroller
 
-\- ARM Cortex-M3 architecture
+- ARM Cortex-M3 architecture
 
-\- 5 V USB Micro-B power supply
+- 5 V USB Micro-B power supply
 
-\- AMS1117-3.3 voltage regulator
+- AMS1117-3.3 voltage regulator
 
-\- 16 MHz crystal oscillator
+- 16 MHz crystal oscillator
 
-\- SWD programming and debugging interface
+- SWD programming and debugging interface
 
-\- UART and I2C communication interfaces
+- UART and I2C communication interfaces
 
-\- BOOT0 configuration switch
+- BOOT0 configuration switch
 
-\- Power indicator LED
+- Power indicator LED
 
 
 
-\## PCB Specifications
+## PCB Specifications
 
 
 
